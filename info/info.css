@@ -1,0 +1,180 @@
+@font-face {
+    font-family: 'VazirMatn';
+    src: url("../Fonts/Vazirmatn-Bold.ttf") format(truetype);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+svg{
+    width: 30px;
+    height: 30px;
+}
+body {
+  background-color: rgb(14, 14, 32);
+  font-family: 'VazirMatn';
+}
+.nav{
+    display: flex;
+    background: rgba(152, 150, 150, 0.26);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(15.2px);
+    border: 1px solid rgba(206, 202, 202, 0.31);
+    height: 5rem;
+    margin: 2rem 2rem 0rem 2rem;
+    border-radius: 12px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    margin-bottom: 10rem;
+}
+.nav-right{
+}
+.nav-lists{
+    display: flex;
+    gap: 2rem;
+}
+.nav-list{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    gap: 0.2rem;
+    transition: all ease-in 300ms;
+}
+.nav-list:hover{
+    color: rgb(249, 177, 23);
+    transition: all ease-in 300ms;
+    scale: 1.1;
+}
+.nav-list__svg{
+    width: 25px;
+    height: 25px;
+}
+/* About Us */
+.aboute-us{
+    margin: 4rem 3rem;
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+}
+.information{
+    margin-bottom: 2rem;
+}
+.information-title{
+    margin-bottom: 1rem;
+}
+.information-text{
+    color: rgb(99, 97, 97);
+}
+.email-address{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+.email-address__svg{
+
+}
+.email-address__texts{
+    display: flex;
+    flex-direction: column;
+
+}
+.email-address__title{
+
+}
+.email-address__text{
+    color: rgb(99, 97, 97);
+}
+.address{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+.address-svg{
+
+}
+.address-texts{
+    display: flex;
+    flex-direction: column;
+}
+.address-title{
+
+}
+.address-text{
+    color: rgb(99, 97, 97);
+}
+.house-number{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+.house-number__svg{
+
+}
+.house-number__texts{
+    display: flex;
+    flex-direction: column;
+}
+.house-number__title{
+
+}
+.house-number__text{
+    color: rgb(99, 97, 97);
+}
+/* Aboute Us */
+
+/* Footer */
+.footer{
+    height: 10rem;
+    background-color: #252525;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 3rem;
+}
+.footer-right{
+    
+}
+.footer-icons__link{
+    display: flex;
+    gap: 1.5rem;
+}
+.footer-icon__link:hover{
+    scale: 0.9;
+    transition: all ease-in 300ms;
+}
+.footer-icon__link{
+    transition: all ease-in 300ms;
+    text-decoration: none;
+}
+.footer-icon__svg{
+    height: 4rem;
+    width: 4rem;
+}
+.footer-left{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.footer-img{
+}
+.footer-text{
+    color: whitesmoke;
+}
+.footer-text__link{
+    text-decoration: none;
+    color: orange;
+    transition: all ease-in 300ms;
+}
+.footer-text__link:hover{
+    color: rgb(141, 96, 11);
+    transition: all ease-in 300ms;
+}
+/* Footer */
